@@ -22,22 +22,36 @@
 
 module display#(parameter scalar = 50000)(
     input clk,
-    input [7:0] sw,
+    input [7:0] numnum,
     output [6:0] seg,
-    output [3:0] all
+    output reg [3:0] all
     );
     
     wire [1:0] select;
     wire [3:0] select_int;
     wire [6:0] decoded_segments;
+    wire  [3:0] hundreds, tens, ones;
+    wire thousands = 4'b0000;
     
     clock_division #(.scalar(scalar)) Div1(
        .clk(clk),
        .out(select)
     );
     
+    bianary2decimal conv(
+        .num(numnum),
+        .ones(ones),
+        .tens(tens),
+        .hundreds(hundreds)
+    );
+    
     four_to_one mux(
-        .all({a, b, c, d})
+        .sel(select),
+        .a(ones),
+        .b(tens),
+        .c(hundreds),
+        .d(thousands),
+        .out(select_int)
     );
     
     decoded_segment Dec1(
@@ -47,6 +61,13 @@ module display#(parameter scalar = 50000)(
     );
     
     assign seg = ~decoded_segments;
-    assign all = select ? 4'b1101 : 4'b1110;
-    
+    always @(*) begin  
+        case (select)
+            2'b00: all = 4'b1110;
+            2'b01: all = 4'b1101;
+            2'b01: all = 4'b1011;
+            2'b01: all = 4'b0111;
+            default: all = 4'b1111;
+        endcase
+    end
 endmodule

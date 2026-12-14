@@ -27,11 +27,45 @@ module basys3_top(
     output [3:0] an
     );
     
-    LFSR lfsr();
-    counter count();
-    steady_button l();
-    steady_button r();
-    steady_button c();
-    display();
+    reg [7:0] seed, rand_num;
+    wire new_seed, new_num;
+    
+    counter counte(
+        .reset(reset),
+        .clk(clk),
+        .seed(count)
+    );
+    
+    LFSR lfsr(
+        .seed(seed),
+        .reset(reset),
+        .rand_num(num)
+    );
+    
+    steady_button l(
+        .clk(clk),
+        .reset(reset),
+        .new_seed(btn_pressed),
+        .sbtnL(load)
+    );
+    
+    steady_button r(
+        .clk(clk),
+        .reset(reset),
+        .new_num(btn_pressed),
+        .sbtnR(load)
+    );
+    
+    steady_button c(
+        .clk(clk),
+        .reset(reset),
+        .reset(btn_pressed),
+        .sbtnC(load)
+    );
+    
+    display(
+        .clk(clk),
+        .seg(seg)
+    );
     
 endmodule
