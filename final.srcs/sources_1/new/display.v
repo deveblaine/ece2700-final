@@ -21,7 +21,7 @@
 
 
 module display#(parameter scalar = 50000)(
-    input clk,
+    input clk, reset,
     input [7:0] numnum,
     output [6:0] seg,
     output reg [3:0] all
@@ -35,6 +35,7 @@ module display#(parameter scalar = 50000)(
     
     clock_division #(.scalar(scalar)) Div1(
        .clk(clk),
+       .reset(reset),
        .out(select)
     );
     
@@ -50,7 +51,7 @@ module display#(parameter scalar = 50000)(
         .a(ones),
         .b(tens),
         .c(hundreds),
-        .d(thousands),
+        .d(4'b0000),
         .out(select_int)
     );
     
@@ -65,8 +66,8 @@ module display#(parameter scalar = 50000)(
         case (select)
             2'b00: all = 4'b1110;
             2'b01: all = 4'b1101;
-            2'b01: all = 4'b1011;
-            2'b01: all = 4'b0111;
+            2'b10: all = 4'b1011;
+            2'b11: all = 4'b1111;
             default: all = 4'b1111;
         endcase
     end

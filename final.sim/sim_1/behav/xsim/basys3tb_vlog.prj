@@ -1,0 +1,20 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../final.srcs/sources_1/new/FourToSixteenDec.v" \
+"../../../../final.srcs/sources_1/new/LFSR.v" \
+"../../../../final.srcs/sources_1/new/ThreeToEightDec.v" \
+"../../../../final.srcs/sources_1/new/basys3_top.v" \
+"../../../../final.srcs/sources_1/new/bianary2decimal.v" \
+"../../../../final.srcs/sources_1/new/clock_division.v" \
+"../../../../final.srcs/sources_1/new/counter.v" \
+"../../../../final.srcs/sources_1/new/decoded_segment.v" \
+"../../../../final.srcs/sources_1/new/display.v" \
+"../../../../final.srcs/sources_1/new/four_to_one.v" \
+"../../../../final.srcs/sources_1/new/steady_button.v" \
+"../../../../final.srcs/sim_1/new/basys3tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

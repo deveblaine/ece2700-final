@@ -24,14 +24,11 @@ module counter(
     input wire clk, reset,
     output reg [7:0] count
     );
-    integer temp;
-    always@(posedge clk or negedge reset)begin    
-        if (!reset) begin
+
+    always@(posedge clk)begin    
+        if (reset)
             count <= 8'b00000000;
-        end else if (count == 8'b11111111) begin
-            count <= 8'b00000000;
-        end else begin
+        else
             count <= count + 8'b00000001;
-        end
     end
 endmodule

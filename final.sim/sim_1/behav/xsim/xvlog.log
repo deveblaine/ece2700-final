@@ -1,0 +1,26 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sources_1/new/FourToSixteenDec.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module FourToSixteenDec
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sources_1/new/LFSR.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LFSR
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sources_1/new/ThreeToEightDec.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ThreeToEightDec
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sources_1/new/basys3_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module basys3_top
+WARNING: [VRFC 10-3248] data object 'reset' is already declared [/home/a02388530/final/final.srcs/sources_1/new/basys3_top.v:31]
+WARNING: [VRFC 10-9364] second declaration of 'reset' is ignored [/home/a02388530/final/final.srcs/sources_1/new/basys3_top.v:31]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sources_1/new/bianary2decimal.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bianary2decimal
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sources_1/new/clock_division.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module clock_division
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sources_1/new/counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module counter
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sources_1/new/decoded_segment.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoded_segment
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sources_1/new/display.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module display
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sources_1/new/four_to_one.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module four_to_one
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sources_1/new/steady_button.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module steady_button
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02388530/final/final.srcs/sim_1/new/basys3tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module basys3tb

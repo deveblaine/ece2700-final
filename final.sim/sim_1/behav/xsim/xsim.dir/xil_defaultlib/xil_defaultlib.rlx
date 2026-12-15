@@ -1,0 +1,17 @@
+0.7
+2020.2
+Dec 15 2024
+09:04:49
+/home/a02388530/final/final.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+/home/a02388530/final/final.srcs/sim_1/new/basys3tb.v,1797294994,verilog,,,,basys3tb,,,,,,,,
+/home/a02388530/final/final.srcs/sources_1/new/FourToSixteenDec.v,1797276662,verilog,,/home/a02388530/final/final.srcs/sources_1/new/LFSR.v,,FourToSixteenDec,,,,,,,,
+/home/a02388530/final/final.srcs/sources_1/new/LFSR.v,1797294254,verilog,,/home/a02388530/final/final.srcs/sources_1/new/ThreeToEightDec.v,,LFSR,,,,,,,,
+/home/a02388530/final/final.srcs/sources_1/new/ThreeToEightDec.v,1797276706,verilog,,/home/a02388530/final/final.srcs/sources_1/new/basys3_top.v,,ThreeToEightDec,,,,,,,,
+/home/a02388530/final/final.srcs/sources_1/new/basys3_top.v,1797294269,verilog,,/home/a02388530/final/final.srcs/sources_1/new/bianary2decimal.v,,basys3_top,,,,,,,,
+/home/a02388530/final/final.srcs/sources_1/new/bianary2decimal.v,1797291301,verilog,,/home/a02388530/final/final.srcs/sources_1/new/clock_division.v,,bianary2decimal,,,,,,,,
+/home/a02388530/final/final.srcs/sources_1/new/clock_division.v,1797286895,verilog,,/home/a02388530/final/final.srcs/sources_1/new/counter.v,,clock_division,,,,,,,,
+/home/a02388530/final/final.srcs/sources_1/new/counter.v,1797293680,verilog,,/home/a02388530/final/final.srcs/sources_1/new/decoded_segment.v,,counter,,,,,,,,
+/home/a02388530/final/final.srcs/sources_1/new/decoded_segment.v,1797276842,verilog,,/home/a02388530/final/final.srcs/sources_1/new/display.v,,decoded_segment,,,,,,,,
+/home/a02388530/final/final.srcs/sources_1/new/display.v,1797294778,verilog,,/home/a02388530/final/final.srcs/sources_1/new/four_to_one.v,,display,,,,,,,,
+/home/a02388530/final/final.srcs/sources_1/new/four_to_one.v,1797289011,verilog,,/home/a02388530/final/final.srcs/sources_1/new/steady_button.v,,four_to_one,,,,,,,,
+/home/a02388530/final/final.srcs/sources_1/new/steady_button.v,1797284157,verilog,,/home/a02388530/final/final.srcs/sim_1/new/basys3tb.v,,steady_button,,,,,,,,

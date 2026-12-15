@@ -22,17 +22,18 @@
 
 module LFSR(
     input  wire [7:0] seed,
-    input  wire btn, reset,
+    input  wire new_seed, new_num, reset, clk,
     output reg  [7:0] num
 );
-    wire feedback = num[6] ^ num[4] ^ num[1];
+    wire feedback = num[7] ^ num[5] ^ num[4] ^ num[3];
 
-    always @(posedge btn or negedge reset) begin
-        if (!reset) begin
+    always @(posedge clk) begin
+        if (reset) begin    
+            num <= 8'hFF;
+        end else if (new_seed) begin
             num <= (seed == 8'b0) ? 8'hFF : seed;
-        end else begin
+        end else if (new_num) begin
             num <= {num[6:0], feedback};
         end
     end
-
 endmodule
